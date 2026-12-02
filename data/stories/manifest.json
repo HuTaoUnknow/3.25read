@@ -1,0 +1,47 @@
+{
+  "title": "剧情库增量：星星不愿入睡",
+  "language": "zh-Hans-CN",
+  "updated_at_local": "2026-12-02 15:00 Asia/Shanghai",
+  "client": "2.8.01",
+  "policy": "剧情正文与图像均来自官方游戏内容的社区转存，不是官网公开页。官方资讯字段仍以 data/timeline.json 的 official_* 为准，本目录不得覆盖那些字段。复刻活动不收录。角色贴纸取各活动剧情中登场角色的 AVG 立牌/差分代表图，不是干员精二立绘或皮肤（该项属后续任务）。官方商店中的「贴纸包」多为集成战略等模式，与这 87 条首次活动无系统对应，故不以那些礼包替代剧情角色贴纸。",
+  "sources": {
+    "text": {
+      "kind": "unofficial_dump_of_official_game_text",
+      "repo": "https://github.com/Kengxxiao/ArknightsGameData",
+      "path": "zh_CN/gamedata/story + excel/story_review_table.json",
+      "note": "社区对国服官方剧情脚本与回顾表的转存。正文是游戏内官方中文，来源标注为非官方转存。不得写回 official_* 字段。"
+    },
+    "images": {
+      "kind": "unofficial_mirror_of_official_game_art",
+      "site": "https://torappu.prts.wiki",
+      "project": "MooncellWiki/ak-asset-storage",
+      "url_pattern": "https://torappu.prts.wiki/assets/avg/{background|images|characters}/...",
+      "note": "社区对官方客户端资源的解码镜像。图像内容是官方游戏美术，来源标注为非官方转存。"
+    }
+  },
+  "events": [
+    {
+      "timeline_id": "SideStory-星星不愿入睡",
+      "story_review_id": "act56side",
+      "name_zh": "星星不愿入睡",
+      "kind": "SideStory",
+      "official_ep": null,
+      "chapter_count": 19,
+      "chapters_with_text": 19,
+      "background_count": 54,
+      "cg_count": 24,
+      "sticker_count": 53,
+      "index": "events/act56side/index.json",
+      "coverage": {
+        "chapters": 19,
+        "chapters_with_text": 19,
+        "backgrounds_found": 54,
+        "backgrounds_total": 54,
+        "cgs_found": 24,
+        "cgs_total": 24,
+        "stickers_found": 28,
+        "stickers_total": 53
+      }
+    }
+  ]
+}

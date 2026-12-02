@@ -1,0 +1,29 @@
+{
+  "title": "剧情库增量：星星不愿入睡",
+  "client": "2.8.01",
+  "stories": [
+    {
+      "id": "SideStory-星星不愿入睡",
+      "name_zh": "星星不愿入睡",
+      "kind": "SideStory",
+      "official_ep": null,
+      "official_date": "2026-12-02",
+      "official_date_kind": "cn_first_run_open",
+      "official_date_raw": "12月02日 12:00 - 12月23日 03:59",
+      "official_announcement_date": "2026-11-27",
+      "url": "https://ak.hypergryph.com/news/4913",
+      "brief_official": "一、全新SideStory「星星不愿入睡」，活动关卡开启\n活动时间：12月02日 12:00 - 12月23日 03:59\n解锁条件：通关主线1-10\n活动说明：活动期间将开放「星星不愿入睡」活动关卡，玩家可通过活动关卡作战、完成相关活动任务以及活动商店获取相关活动奖励\n\n活动关卡将进行分段式开启：",
+      "region_ids": [],
+      "location_note": "未在本条官网预告标题/已摘录正文中找到可核对的国家或地区名称。",
+      "official_in_universe_date_note": "未在本条官网预告标题/已摘录正文中找到泰拉纪年。",
+      "sort_rule": "cn_first_run_date",
+      "sort_key": "release:2026-12-02:星星不愿入睡",
+      "sort_basis": "按官网首次活动预告中写明的开放日排列，这是现实世界发售顺序，不是官方泰拉纪年顺序。",
+      "sort_source": "https://ak.hypergryph.com/news/4913",
+      "unlock_condition_official": "通关主线1-10",
+      "has_rerun_announcement": false,
+      "later_reprint_announcements": [],
+      "unofficial": {}
+    }
+  ]
+}

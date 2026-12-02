@@ -1,0 +1,98 @@
+{
+  "client": "2.8.01",
+  "data_version": "26-11-27-15-06-12-14016618",
+  "source": {
+    "kind": "unofficial_dump_of_official_client_tables",
+    "repo": "https://github.com/Kengxxiao/ArknightsGameData",
+    "commit": "9a71210244df6a1db918b9637a43418c4727a5fd",
+    "tables": [
+      "character_table.json",
+      "uniequip_table.json"
+    ],
+    "note": "社区对国服官方客户端表的转存。不得写回 official_*。"
+  },
+  "branches": [
+    {
+      "id": "mechanizedrifleman",
+      "name_zh": "阵地射手",
+      "operator_count": 1,
+      "in_live_client_table": true,
+      "announced_unreleased": false,
+      "note": "国服客户端 uniequip_table.subProfDict（Client 2.8.01）中的官方分支名与 id。社区转存，不得写回 official_*。"
+    }
+  ],
+  "operators": [
+    {
+      "char_id": "char_4152_morphs",
+      "name_zh": "莫菲丝",
+      "display_name_zh": "莫菲丝",
+      "appellation": "Morpheus",
+      "rarity": 6,
+      "profession_id": "CASTER",
+      "profession_zh": "术师",
+      "sub_profession_id": "soulcaster",
+      "sub_profession_zh": "塑灵术师",
+      "position": "RANGED",
+      "position_zh": "远程",
+      "tags": [
+        "召唤",
+        "群攻"
+      ],
+      "is_not_obtainable": false,
+      "is_patch_form": false,
+      "patch_of": null,
+      "patch_class_label": null,
+      "in_official_catalog": true,
+      "official_name_zh": "莫菲丝",
+      "provenance": "unofficial"
+    },
+    {
+      "char_id": "char_4240_roland",
+      "name_zh": "罗兰",
+      "display_name_zh": "罗兰",
+      "appellation": "Roland",
+      "rarity": 5,
+      "profession_id": "SNIPER",
+      "profession_zh": "狙击",
+      "sub_profession_id": "mechanizedrifleman",
+      "sub_profession_zh": "阵地射手",
+      "position": "RANGED",
+      "position_zh": "远程",
+      "tags": [
+        "输出",
+        "召唤"
+      ],
+      "is_not_obtainable": false,
+      "is_patch_form": false,
+      "patch_of": null,
+      "patch_class_label": null,
+      "in_official_catalog": true,
+      "official_name_zh": "罗兰",
+      "provenance": "unofficial"
+    },
+    {
+      "char_id": "char_4241_renatu",
+      "name_zh": "初旬",
+      "display_name_zh": "初旬",
+      "appellation": "Renature",
+      "rarity": 5,
+      "profession_id": "MEDIC",
+      "profession_zh": "医疗",
+      "sub_profession_id": "incantationmedic",
+      "sub_profession_zh": "咒愈师",
+      "position": "RANGED",
+      "position_zh": "远程",
+      "tags": [
+        "治疗",
+        "输出"
+      ],
+      "is_not_obtainable": false,
+      "is_patch_form": false,
+      "patch_of": null,
+      "patch_class_label": null,
+      "in_official_catalog": true,
+      "official_name_zh": "初旬",
+      "provenance": "unofficial"
+    }
+  ]
+}

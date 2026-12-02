@@ -1,0 +1,133 @@
+{
+  "title": "干员库增量（官方公开资料）",
+  "client": "2.8.01",
+  "policy": "仅收录官网可核对字段。职业/分支与养成数值见 unofficial 增量，不得覆盖已有 official_*。",
+  "operators": [
+    {
+      "name_zh": "莫菲丝",
+      "official_codenames": [],
+      "official_site_codes": [],
+      "real_name_official": null,
+      "rarity": 6,
+      "limited": null,
+      "class_profession": null,
+      "subclass_branch": null,
+      "profile_official": null,
+      "voice_actors": {},
+      "public_recruit": null,
+      "stats_official": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "other": [],
+        "note": "未在已检索的官方网页中找到该干员的生命/攻击/防御等基础数值表。"
+      },
+      "official_skill_texts": [],
+      "training_notes_official": [],
+      "potential_official": [],
+      "modules_official": [
+        {
+          "note": "官网停机维护公告写明新增【莫菲丝】专属模组，未公布模组名称或数值。",
+          "url": "https://ak.hypergryph.com/news/6239",
+          "title": "[明日方舟]12月02日06:00版本更新停机维护公告"
+        }
+      ],
+      "gaps": [
+        "职业/分支：官网预告未写明职业或分支，目录中保持空值。客户端表中的职业/分支见 unofficial/operator_professions.json，不得写回 official_*。",
+        "生命/攻击/防御等养成数值官网未公开。",
+        "官网未公布技能原文与模组数值。"
+      ],
+      "acquisition": [
+        {
+          "method": "标准寻访（限时寻访结束后常驻）",
+          "url": "https://ak.hypergryph.com/news/4913",
+          "title": "[活动预告]SideStory「星星不愿入睡」限时活动即将开启",
+          "excerpt": "新增干员【莫菲丝】、【罗兰】除加入【惊奇幻想夜】寻访外，将在12月03日04:00后加入并常驻其余【标准寻访】卡池"
+        }
+      ],
+      "elite_art_phases_official": []
+    },
+    {
+      "name_zh": "罗兰",
+      "official_codenames": [],
+      "official_site_codes": [],
+      "real_name_official": null,
+      "rarity": 5,
+      "limited": null,
+      "class_profession": null,
+      "subclass_branch": null,
+      "profile_official": null,
+      "voice_actors": {},
+      "public_recruit": null,
+      "stats_official": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "other": [],
+        "note": "未在已检索的官方网页中找到该干员的生命/攻击/防御等基础数值表。"
+      },
+      "official_skill_texts": [],
+      "training_notes_official": [],
+      "potential_official": [],
+      "modules_official": [],
+      "gaps": [
+        "职业/分支：官网预告未写明职业或分支，目录中保持空值。客户端表中的职业/分支见 unofficial/operator_professions.json，不得写回 official_*。",
+        "生命/攻击/防御等养成数值官网未公开。",
+        "官网未公布技能原文与模组数值。"
+      ],
+      "acquisition": [
+        {
+          "method": "标准寻访（限时寻访结束后常驻）",
+          "url": "https://ak.hypergryph.com/news/4913",
+          "title": "[活动预告]SideStory「星星不愿入睡」限时活动即将开启",
+          "excerpt": "新增干员【莫菲丝】、【罗兰】除加入【惊奇幻想夜】寻访外，将在12月03日04:00后加入并常驻其余【标准寻访】卡池"
+        }
+      ],
+      "elite_art_phases_official": []
+    },
+    {
+      "name_zh": "初旬",
+      "official_codenames": [],
+      "official_site_codes": [],
+      "real_name_official": null,
+      "rarity": 5,
+      "limited": null,
+      "class_profession": null,
+      "subclass_branch": null,
+      "profile_official": null,
+      "voice_actors": {},
+      "public_recruit": null,
+      "stats_official": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "other": [],
+        "note": "未在已检索的官方网页中找到该干员的生命/攻击/防御等基础数值表。"
+      },
+      "official_skill_texts": [],
+      "training_notes_official": [],
+      "potential_official": [],
+      "modules_official": [
+        {
+          "note": "官网停机维护公告写明新增【初旬】专属模组，未公布模组名称或数值。",
+          "url": "https://ak.hypergryph.com/news/6239",
+          "title": "[明日方舟]12月02日06:00版本更新停机维护公告"
+        }
+      ],
+      "gaps": [
+        "职业/分支：官网预告未写明职业或分支，目录中保持空值。客户端表中的职业/分支见 unofficial/operator_professions.json，不得写回 official_*。",
+        "生命/攻击/防御等养成数值官网未公开。",
+        "官网未公布技能原文与模组数值。"
+      ],
+      "acquisition": [
+        {
+          "method": "活动限定获取（仅该活动）",
+          "url": "https://ak.hypergryph.com/news/4913",
+          "title": "[活动预告]SideStory「星星不愿入睡」限时活动即将开启",
+          "excerpt": "新增干员【初旬】仅在本次「星星不愿入睡」活动中获取。暂不加入【惊奇幻想夜】及任何【标准寻访】、【中坚寻访】"
+        }
+      ],
+      "elite_art_phases_official": []
+    }
+  ]
+}

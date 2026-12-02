@@ -1,0 +1,10 @@
+{
+  "client": "2.8.01",
+  "data_version": "26-11-27-15-06-12-14016618",
+  "source": "https://ak-conf.hypergryph.com/config/prod/official/Android/version",
+  "dump_repo": "https://github.com/Kengxxiao/ArknightsGameData",
+  "dump_commit": "9a71210244df6a1db918b9637a43418c4727a5fd",
+  "dump_message": "[CN UPDATE] Client:2.8.01 Data:26-11-27-15-06-12-14016618",
+  "collected_at": "2026-12-02 15:00 (Asia/Shanghai)",
+  "note": "client 字段来自官方 version 接口与同期国服客户端表转存，不是自行编造。"
+}

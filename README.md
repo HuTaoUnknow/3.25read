@@ -1,0 +1,39 @@
+# 3.25read — Terra Archive 资料包
+
+这是给 **HuTaoUnknow 的《明日方舟》年表/剧情应用（Terra Archive / arknights-qt）** 使用的公开资料仓库，供应用在「设置 → 拉取新剧情」中更新本地剧情库与干员公开资料。
+
+**这不是鹰角网络 / Hypergryph 的官方仓库**，也不代表官方授权转载全部游戏资源。请不要把本仓库当作官网或官方 SDK。本仓库不包含官方商标、启动器或游戏安装目录中的图标与可执行文件。
+
+## 本包内容（2026-12-02 国服更新）
+
+- 客户端版本：**明日方舟 2.8.01**（官方 `ak-conf` version 接口 `clientVersion`，以及同期国服客户端表转存标注 `Client:2.8.01` / `Data:26-11-27-15-06-12-14016618`）。
+- 新剧情：SideStory **「星星不愿入睡」**（`act56side`，19 章）。活动开放日 2026-12-02 12:00，来源官网预告 https://ak.hypergryph.com/news/4913 。
+- 新干员（官网公布姓名与星级、获取途径）：
+  - **莫菲丝**（6 星，寻访 / 12月03日 04:00 后常驻标准寻访）`char_4152_morphs`
+  - **罗兰**（5 星，寻访 / 同期常驻标准寻访）`char_4240_roland`
+  - **初旬**（5 星，仅本次活动获取）`char_4241_renatu`
+- 职业与分支、`char_id` 来自国服客户端表的社区转存（Kengxxiao/ArknightsGameData，提交 `9a71210`），**不得覆盖应用里已有条目的 official_\*** 字段。
+- 剧情正文来自上述转存中的官方 AVG 脚本；背景/CG/角色 AVG 立牌来自 torappu.prts.wiki 对官方游戏美术的镜像。角色图是剧情 AVG 立牌，不是精二立绘或时装。本次镜像尚未提供全部新立牌（含莫菲丝等），缺图会在事件 `index.json` 的 coverage 中标明。
+
+官网公告写明：活动期间【情报处理室】无法浏览当期剧情，结束后再收录。本包中的脚本取自客户端表转存，与情报处理室是否开放不是同一渠道。
+
+## 目录（与应用 StoryLibrary 拉取逻辑对齐）
+
+```
+data/client_version.json
+data/timeline_additions.json
+data/operators_additions.json
+data/unofficial/operator_professions_additions.json
+data/stories/manifest.json
+data/stories/events/act56side/
+data/stories/_shared/          # 仅本包新增的背景/CG/立牌
+```
+
+应用会把本仓库的 zipball 合并进本地 `user/data` 覆盖层：只追加尚未存在的剧情 id 与干员名，失败时不改动已有本地剧情。
+
+## 来源
+
+- 官网新闻：https://ak.hypergryph.com/news/4913 、https://ak.hypergryph.com/news/6239
+- 官方 version 接口：https://ak-conf.hypergryph.com/config/prod/official/Android/version
+- 国服客户端表/剧情脚本社区转存：https://github.com/Kengxxiao/ArknightsGameData/commit/9a71210244df6a1db918b9637a43418c4727a5fd
+- 官方美术镜像：https://torappu.prts.wiki
