@@ -1,10 +1,25 @@
-# 3.25read — Terra Archive 资料包
+# 3.25read
 
-这是给 **HuTaoUnknow 的《明日方舟》年表/剧情应用（Terra Archive / arknights-qt）** 使用的公开资料仓库，供应用在「设置 → 拉取新剧情」中更新本地剧情库与干员公开资料。
+这是给 **HuTaoUnknow 的《明日方舟》年表 / 剧情应用（Terra Archive / arknights-qt）** 使用的公开仓库。它同时提供：
 
-**这不是鹰角网络 / Hypergryph 的官方仓库**，也不代表官方授权转载全部游戏资源。请不要把本仓库当作官网或官方 SDK。本仓库不包含官方商标、启动器或游戏安装目录中的图标与可执行文件。
+1. **第一版 Windows 应用发行包**（见下方 GitHub Release）
+2. 应用在「设置 → 拉取新剧情」中使用的资料包
 
-## 本包内容（2026-12-02 国服更新）
+**这不是鹰角网络 / Hypergryph 的官方仓库或官方产品**，也不代表官方授权以官方名义发行。请不要把本仓库或本应用当作官网、官方客户端、官方启动器或官方 SDK。本仓库与发行包不包含官方商标，以及官方游戏安装目录中的图标或可执行文件。应用使用自制的六棱地块图标。
+
+若要游玩《明日方舟》官方游戏，请前往官方渠道获取官方客户端。
+
+## 第一版发行（v1.0.0，Windows）
+
+- 发布页：https://github.com/HuTaoUnknow/3.25read/releases/tag/v1.0.0
+- 安装包：`TerraArchive-Setup-1.0.0-windows-x64.exe`
+- 直链：https://github.com/HuTaoUnknow/3.25read/releases/download/v1.0.0/TerraArchive-Setup-1.0.0-windows-x64.exe
+
+这是本应用的第一版可安装发行，面向 Windows 10/11 64 位。安装包已包含 Qt 6.11 MinGW 运行库与应用资料（剧情、干员、地图等），无需另行安装 Qt，可独立运行。默认安装到当前用户目录，一般不需要管理员权限。
+
+本版功能包括：泰拉地图与剧情一览、按官方曲谱排列的 14 条乐章时间线、剧情 AVG 阅读、干员资料、设置页与资料库拉取。发行安装包以 GitHub Release 资产发布，没有把安装包二进制写入 git 历史。
+
+## 资料包内容（2026-12-02 国服更新）
 
 - 客户端版本：**明日方舟 2.8.01**（官方 `ak-conf` version 接口 `clientVersion`，以及同期国服客户端表转存标注 `Client:2.8.01` / `Data:26-11-27-15-06-12-14016618`）。
 - 新剧情：SideStory **「星星不愿入睡」**（`act56side`，19 章）。活动开放日 2026-12-02 12:00，来源官网预告 https://ak.hypergryph.com/news/4913 。
