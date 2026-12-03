@@ -9,19 +9,25 @@
 
 若要游玩《明日方舟》官方游戏，请前往官方渠道获取官方客户端。
 
-## 当前发行（v1.2.0，Windows）
+## 当前发行（v1.3.0，Windows）
+
+- 发布页：https://github.com/HuTaoUnknow/3.25read/releases/tag/v1.3.0
+- 安装包：`TerraArchive-Setup-1.3.0-windows-x64.exe`
+- 直链：https://github.com/HuTaoUnknow/3.25read/releases/download/v1.3.0/TerraArchive-Setup-1.3.0-windows-x64.exe
+
+本版是在 v1.2.0 之后的新版本，**没有覆盖或删除** [v1.2.0](https://github.com/HuTaoUnknow/3.25read/releases/tag/v1.2.0)、[v1.1.0](https://github.com/HuTaoUnknow/3.25read/releases/tag/v1.1.0) 与 [v1.0.0](https://github.com/HuTaoUnknow/3.25read/releases/tag/v1.0.0)。面向 Windows 10/11 64 位。安装包已包含 Qt 6.11 MinGW 运行库与应用资料，无需另行安装 Qt。默认安装到当前用户目录，一般不需要管理员权限。发行安装包以 GitHub Release 资产发布，没有把安装包二进制写入 git 历史。
+
+### 本版改动
+
+- 以本机官方游戏为权威，对照并补全线上未收录、但游戏回顾表与曲谱中已有的剧情：**主线 EP00–EP04、EP07「苦难摇篮」**，故事集 **「洪炉示岁」「踏寻往昔之风」**，以及官网已公布的联动 SideStory **「月行水上」**。时间轴现为 96 条。无官网开放日的条目不编造 official_date。曲谱注明联动不编入乐章，故「月行水上」不写入曲谱连线，但正文已按游戏收录。
+- 「月行水上」8 首剧情 BGM（PRTS 为 404）以及该活动缺失的 15 张 AVG 立牌，从本机官方客户端的只读副本按 LZ4AK 解码入库为本地 OGG / PNG+WebP。不把无效 404 外链当作可播放地址。官方游戏安装目录未被修改。
+- 没有改写已有条目的 official_* 字段。这是非官方观赏器与资料包，不是官方产品。
+
+## 上一版发行（v1.2.0，仍可用）
 
 - 发布页：https://github.com/HuTaoUnknow/3.25read/releases/tag/v1.2.0
 - 安装包：`TerraArchive-Setup-1.2.0-windows-x64.exe`
 - 直链：https://github.com/HuTaoUnknow/3.25read/releases/download/v1.2.0/TerraArchive-Setup-1.2.0-windows-x64.exe
-
-本版是在 v1.1.0 之后的新版本，**没有覆盖或删除** [v1.1.0](https://github.com/HuTaoUnknow/3.25read/releases/tag/v1.1.0) 与 [v1.0.0](https://github.com/HuTaoUnknow/3.25read/releases/tag/v1.0.0)。面向 Windows 10/11 64 位。安装包已包含 Qt 6.11 MinGW 运行库与应用资料，无需另行安装 Qt。默认安装到当前用户目录，一般不需要管理员权限。发行安装包以 GitHub Release 资产发布，没有把安装包二进制写入 git 历史。
-
-### 本版改动
-
-- **补齐「星星不愿入睡」缺失资源**：4 首剧情 BGM（`$advanture_intro` / `$advanture_loop`，官方拼法 advanture；`$enchantment_intro` / `$enchantment_loop`）已从本机官方客户端的只读副本解码为本地 OGG，按官方 AudioClip 名入库。播放器用本地文件，不写 404 的 PRTS 外链。播放时若有 intro 会先播 intro，再循环 loop。
-- **AVG 立牌**：活动缺失立牌已从同样的只读副本解码为 PNG/WebP，写入 `_shared/stickers`，「星星不愿入睡」立牌覆盖由 28/53 补到 **53/53**。`avg_npc_2498_1` 一并入库，但该立牌不在本活动 53 条索引中。没有改写任何 `official_*` 字段。
-- 官方游戏安装目录未被修改。这是非官方观赏器对官方资源的本地解码缓存，不是官方产品。
 
 ## 上一版发行（v1.1.0，仍可用）
 
@@ -71,4 +77,4 @@ app-src/                       # 应用源码摘录，不是完整游戏工程
 - 官方 version 接口：https://ak-conf.hypergryph.com/config/prod/official/Android/version
 - 国服客户端表/剧情脚本社区转存：https://github.com/Kengxxiao/ArknightsGameData/commit/9a71210244df6a1db918b9637a43418c4727a5fd
 - 官方美术镜像：https://torappu.prts.wiki
-- v1.2.0 本地解码曲目与立牌：用户本机官方客户端安装目录的只读副本（未改游戏目录）
+- v1.2.0 / v1.3.0 本地解码曲目与立牌：用户本机官方客户端安装目录的只读副本（未改游戏目录）
