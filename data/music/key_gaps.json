@@ -1,0 +1,37 @@
+{
+  "title": "Unresolved story BGM keys",
+  "note": "这些 key 已出现在剧情脚本或官方 story_variables 中，但还没有已核实的播放地址，因此未写入可播放对照表，避免写入无效链接。proposed_url 只是按现有对照规则推出来的候选地址，不能当作可播放链接。",
+  "checked_at": "2026-12-03 10:01 Asia/Shanghai",
+  "sources": [
+    "Official client gamedata story_variables.json (unofficial dump: https://github.com/Kengxxiao/ArknightsGameData)",
+    "URL rule identical to data/music/key_map.json: https://static.prts.wiki/music/music/{path after Sound_Beta_2/Music/}.mp3 (folder AVG is published as avg)",
+    "Verification: HTTP GET/HEAD of the proposed PRTS URL returned 404 on 2026-12-03; ASS did not provide a playable address either."
+  ],
+  "key_count": 4,
+  "keys": {
+    "advanture_intro": {
+      "path": "Sound_Beta_2/Music/AVG/m_avg_advanture_intro",
+      "proposed_url": "https://static.prts.wiki/music/music/avg/m_avg_advanture_intro.mp3",
+      "url_verified": false,
+      "reason": "story_variables 已有路径，按现有规则生成的 PRTS 地址返回 404，ASS 也尚未提供可播放地址。官方拼法为 advanture。"
+    },
+    "advanture_loop": {
+      "path": "Sound_Beta_2/Music/AVG/m_avg_advanture_loop",
+      "proposed_url": "https://static.prts.wiki/music/music/avg/m_avg_advanture_loop.mp3",
+      "url_verified": false,
+      "reason": "story_variables 已有路径，按现有规则生成的 PRTS 地址返回 404，ASS 也尚未提供可播放地址。官方拼法为 advanture。"
+    },
+    "enchantment_intro": {
+      "path": "Sound_Beta_2/Music/AVG/m_avg_enchantment_intro",
+      "proposed_url": "https://static.prts.wiki/music/music/avg/m_avg_enchantment_intro.mp3",
+      "url_verified": false,
+      "reason": "story_variables 已有路径，按现有规则生成的 PRTS 地址返回 404，ASS 也尚未提供可播放地址。"
+    },
+    "enchantment_loop": {
+      "path": "Sound_Beta_2/Music/AVG/m_avg_enchantment_loop",
+      "proposed_url": "https://static.prts.wiki/music/music/avg/m_avg_enchantment_loop.mp3",
+      "url_verified": false,
+      "reason": "story_variables 已有路径，按现有规则生成的 PRTS 地址返回 404，ASS 也尚未提供可播放地址。"
+    }
+  }
+}
